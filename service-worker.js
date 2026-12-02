@@ -1,4 +1,4 @@
-const CACHE = 'velocimetro-shell-v13';
+const CACHE = 'velocimetro-shell-v14';
 const ASSETS = [
   './',
   './index.html',
